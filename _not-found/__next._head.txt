@@ -1,0 +1,5 @@
+1:"$Sreact.fragment"
+2:I[97367,["/disprocarco-propuesta/_next/static/chunks/158myu8e_yme3.js"],"ViewportBoundary"]
+3:I[97367,["/disprocarco-propuesta/_next/static/chunks/158myu8e_yme3.js"],"MetadataBoundary"]
+4:"$Sreact.suspense"
+0:{"rsc":["$","$1","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L2",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L3",null,{"children":["$","$4",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"DISPROCARCO · Mostrador y despacho — Propuesta"}],["$","meta","1",{"name":"description","content":"Propuesta de producto para DISPROCARCO S.A.S. (Cartagena): una sola cola de pedidos para WhatsApp, Instagram y Facebook, lista de precios por kilo con versión vigente, remisión con pesaje real y cuentas de empresa con plazo."}]]}]}]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"INLbypRVdX2KbLsTat7B0"}
